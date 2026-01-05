@@ -12,6 +12,11 @@ This repository contains two scripts for text generation:
 
 ### 1. Environment Setup
 
+Install `uv` (if you haven't already):
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
 This project uses `uv` for environment management. Install dependencies and sync the environment:
 ```bash
 uv sync
